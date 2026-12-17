@@ -1,0 +1,90 @@
+{
+  "name": "claudefolio-pets",
+  "owner": {
+    "name": "ClaudeFolio",
+    "url": "https://claudefolio.com"
+  },
+  "description": "Pixel pets that stand on the Claude Code message box and react to what Claude is doing.",
+  "plugins": [
+    {
+      "name": "mochi-cat",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/mochi-cat-0.1.0.zip",
+        "sha256": "34318ce3a0c9ad27ddfe0e8b75500b8985d8f35f1e8877c728d4b6a8cf563dd1"
+      }
+    },
+    {
+      "name": "pretzel-dachshund",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/pretzel-dachshund-0.1.0.zip",
+        "sha256": "2b7da9891dba47fb834ef42cdf62ee1ba5b4679e8fa7a4f08a4eebbed20f8f4a"
+      }
+    },
+    {
+      "name": "yuzu-capybara",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/yuzu-capybara-0.1.0.zip",
+        "sha256": "aafdf83e401714219aa9adcc70ad083220bca8625febd985c186b179376029aa"
+      }
+    },
+    {
+      "name": "pebble-penguin",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/pebble-penguin-0.1.0.zip",
+        "sha256": "28708f9417901c4ceac497c6d5450b5f8e2ff86d78d6bd0ac448628c163b94e3"
+      }
+    },
+    {
+      "name": "bubbles-axolotl",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/bubbles-axolotl-0.1.0.zip",
+        "sha256": "0d7ce810b276be8d73d97a7690dfb79d0f6837f51cfd772a688a94c9a1edac9b"
+      }
+    },
+    {
+      "name": "gumdrop-slime",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/gumdrop-slime-0.1.0.zip",
+        "sha256": "9b560d9561e2eba70a1ee1132bf13430c537e1468c957caa0e1e0f84699e0030"
+      }
+    },
+    {
+      "name": "shelby-hermit-crab",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/shelby-hermit-crab-0.1.0.zip",
+        "sha256": "7351906101df09796f731005a51c129a4526ffab19ca43b8836606a45b5fabc2"
+      }
+    },
+    {
+      "name": "clover-bunny",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/clover-bunny-0.1.0.zip",
+        "sha256": "782c769f6fa2f304d4b672bf94000a49f204a41014607ea5beffb903f0e51d91"
+      }
+    },
+    {
+      "name": "lily-frog",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/lily-frog-0.1.0.zip",
+        "sha256": "82dc97437534a97d137d70d0c4bf3a5cef5c585231ae29f701cf1a36bf1be2fe"
+      }
+    },
+    {
+      "name": "widget-robot",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/widget-robot-0.1.0.zip",
+        "sha256": "d2a1c57a104e935320c476d3f4c449e86daf182a174ff6242e77c67a44b9fa6e"
+      }
+    }
+  ]
+}
