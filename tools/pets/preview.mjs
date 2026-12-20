@@ -27,10 +27,11 @@ const PETS = [
   ['clover-bunny', true, 'Add a search box to the menu', 'menu.tsx', 'menu.tsx, +27 lines', 'Added. Press / to jump to it.'],
   ['lily-frog', false, 'Explain this function to me', 'parse.ts', 'notes.md, +12 lines', 'I wrote a short explanation in the notes.'],
   ['widget-robot', true, 'Set up a nightly backup', 'deploy.yml', 'backup.yml, +22 lines', 'Set. It runs every night at 2.'],
+  ['biscuit-corgi', false, 'Sort the orders by date', 'orders.ts', 'orders.ts, +9 lines', 'Sorted, newest first.'],
 ]
 const VW = 960, VH = 600, PX = 6, FPS = 8, SECONDS = 25
 // The feeling each one shows near the end, and the occasion its line is for.
-const MOOD = { 'mochi-cat': ['grumpy', 'poke'], 'pretzel-dachshund': ['hum', 'idle'], 'yuzu-capybara': ['sleepy', 'sleepy'], 'pebble-penguin': ['curious', 'idle'], 'bubbles-axolotl': ['hum', 'idle'], 'gumdrop-slime': ['cool', 'big'], 'shelby-hermit-crab': ['shock', 'oops'], 'clover-bunny': ['bored', 'bored'], 'lily-frog': ['curious', 'idle'], 'widget-robot': ['cool', 'big'] }
+const MOOD = { 'mochi-cat': ['grumpy', 'poke'], 'pretzel-dachshund': ['hum', 'idle'], 'yuzu-capybara': ['sleepy', 'sleepy'], 'pebble-penguin': ['curious', 'idle'], 'bubbles-axolotl': ['hum', 'idle'], 'gumdrop-slime': ['cool', 'big'], 'shelby-hermit-crab': ['shock', 'oops'], 'clover-bunny': ['bored', 'bored'], 'lily-frog': ['curious', 'idle'], 'widget-robot': ['cool', 'big'], 'biscuit-corgi': ['hum', 'idle'] }
 const LEFT = 60, RIGHT = 900, GROUND = 446, ROOM = (RIGHT - LEFT) / PX
 
 for (const [name, light, asked, read, edited, answer] of PETS) {
