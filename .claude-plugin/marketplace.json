@@ -93,6 +93,14 @@
         "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/biscuit-corgi-0.1.0.zip",
         "sha256": "6c5dc2a0b1c4e1250cf2159f38706a5b20a901083522ef8bab72ad451c2f27e7"
       }
+    },
+    {
+      "name": "honey-dachshund",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/honey-dachshund-0.1.0.zip",
+        "sha256": "f3aa8566dadeb03e07936b64f69fbcee06c047ca4c9c0bea6bed5568f2c5a349"
+      }
     }
   ]
 }
