@@ -9,7 +9,7 @@ const here = dirname(fileURLToPath(import.meta.url))
 const at = process.argv.indexOf('--out')
 const out = at > 0 ? resolve(process.argv[at + 1]) : resolve(here, '../..')
 // Each with where on the box it starts, from 0 (left) to 1 (right), so two pets don't start as one.
-export const PETS = [['cat', 1], ['dachshund', 0.55], ['capybara', 0.2], ['penguin', 0.8], ['axolotl', 0.38], ['slime', 0.9], ['crab', 0.65], ['bunny', 0.1], ['frog', 0.45], ['robot', 0.72], ['corgi', 0.3]]
+export const PETS = [['cat', 1], ['dachshund', 0.55], ['capybara', 0.2], ['penguin', 0.8], ['axolotl', 0.38], ['slime', 0.9], ['crab', 0.65], ['bunny', 0.1], ['frog', 0.45], ['robot', 0.72], ['corgi', 0.3], ['cream-dachshund', 0.6]]
 
 for (const [file, home] of PETS) {
   const pet = await import('./' + file + '.mjs')
