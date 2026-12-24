@@ -101,6 +101,14 @@
         "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/honey-dachshund-0.1.0.zip",
         "sha256": "f3aa8566dadeb03e07936b64f69fbcee06c047ca4c9c0bea6bed5568f2c5a349"
       }
+    },
+    {
+      "name": "hazel-chipmunk",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/hazel-chipmunk-0.1.0.zip",
+        "sha256": "8102fb03386df69883bd6371d9f5e3154f5a8338a176601d99fd894c763d37e9"
+      }
     }
   ]
 }
