@@ -77,6 +77,8 @@ export function moods(pet) {
     hum: [0, 1, 2, 1].map((i, k) => [front({ eyes: 'happy', tail: k % 2 }), 3, (c) => { put(c, NOTE, 1 + (k % 2), Math.max(0, top - 5 - i)); if (i) put(c, NOTE, 23, Math.max(0, top - 8 + i)) }]),
     curious: [0, 1].map((i) => [front({ eyes: 'up', tail: i }), 6, (c) => put(c, WHAT, 22, Math.max(0, top - 6 + i))]),
   }
+  // A pet can draw any mood its own way: { mood: [[canvas, ticks, over?], ...] }.
+  Object.assign(raw, pet.own?.())
   return Object.fromEntries(Object.entries(raw).map(([mood, list]) => [mood, list.map(([c, ticks, over]) => {
     const done = outline(c)
     if (over) {
