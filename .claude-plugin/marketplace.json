@@ -109,6 +109,14 @@
         "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/hazel-chipmunk-0.1.0.zip",
         "sha256": "8102fb03386df69883bd6371d9f5e3154f5a8338a176601d99fd894c763d37e9"
       }
+    },
+    {
+      "name": "waffles-golden-retriever",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/waffles-golden-retriever-0.1.0.zip",
+        "sha256": "cb5b0537195019ae330d32af32a861acf2b81674a5c9a5ad56427d0138507e3c"
+      }
     }
   ]
 }
