@@ -31,10 +31,11 @@ const PETS = [
   ['honey-dachshund', true, 'Add a note to the readme', 'README.md', 'README.md, +5 lines', 'Added, under Getting started.'],
   ['hazel-chipmunk', false, 'Clean up the old log files', 'cleanup.ts', 'cleanup.ts, +14 lines', 'Done. Logs older than a month are gone.'],
   ['waffles-golden-retriever', true, 'Add a sign-up form', 'signup.tsx', 'signup.tsx, +36 lines', 'Added. It checks the email as you type.'],
+  ['puddles-rubber-duck', false, 'Why is the total wrong?', 'cart.ts', 'cart.ts, +2 lines', 'Found it: the tax was added twice.'],
 ]
 const VW = 960, VH = 600, PX = 6, FPS = 8, SECONDS = 25
 // The feeling each one shows near the end, and the occasion its line is for.
-const MOOD = { 'mochi-cat': ['grumpy', 'poke'], 'pretzel-dachshund': ['hum', 'idle'], 'yuzu-capybara': ['sleepy', 'sleepy'], 'pebble-penguin': ['curious', 'idle'], 'bubbles-axolotl': ['hum', 'idle'], 'gumdrop-slime': ['cool', 'big'], 'shelby-hermit-crab': ['shock', 'oops'], 'clover-bunny': ['bored', 'bored'], 'lily-frog': ['curious', 'idle'], 'widget-robot': ['cool', 'big'], 'biscuit-corgi': ['hum', 'idle'], 'honey-dachshund': ['curious', 'idle'], 'hazel-chipmunk': ['hum', 'idle'], 'waffles-golden-retriever': ['curious', 'bored'] }
+const MOOD = { 'mochi-cat': ['grumpy', 'poke'], 'pretzel-dachshund': ['hum', 'idle'], 'yuzu-capybara': ['sleepy', 'sleepy'], 'pebble-penguin': ['curious', 'idle'], 'bubbles-axolotl': ['hum', 'idle'], 'gumdrop-slime': ['cool', 'big'], 'shelby-hermit-crab': ['shock', 'oops'], 'clover-bunny': ['bored', 'bored'], 'lily-frog': ['curious', 'idle'], 'widget-robot': ['cool', 'big'], 'biscuit-corgi': ['hum', 'idle'], 'honey-dachshund': ['curious', 'idle'], 'hazel-chipmunk': ['hum', 'idle'], 'waffles-golden-retriever': ['curious', 'bored'], 'puddles-rubber-duck': ['curious', 'idle'] }
 const LEFT = 60, RIGHT = 900, GROUND = 446, ROOM = (RIGHT - LEFT) / PX
 
 for (const [name, light, asked, read, edited, answer] of PETS) {
