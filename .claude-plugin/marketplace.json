@@ -117,6 +117,14 @@
         "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/waffles-golden-retriever-0.1.0.zip",
         "sha256": "cb5b0537195019ae330d32af32a861acf2b81674a5c9a5ad56427d0138507e3c"
       }
+    },
+    {
+      "name": "puddles-rubber-duck",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/puddles-rubber-duck-0.1.0.zip",
+        "sha256": "7fde0d585654ef75cd47624ecea88d1de67c4ebe9519b452a2ada9c22a67ee60"
+      }
     }
   ]
 }
