@@ -125,6 +125,14 @@
         "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/puddles-rubber-duck-0.1.0.zip",
         "sha256": "7fde0d585654ef75cd47624ecea88d1de67c4ebe9519b452a2ada9c22a67ee60"
       }
+    },
+    {
+      "name": "sesame-black-cat",
+      "source": {
+        "source": "archive",
+        "url": "https://github.com/claudefoliothemes/claude-code-pets/releases/download/v0.1.0/sesame-black-cat-0.1.0.zip",
+        "sha256": "cd563c42df1b0f9a02642d9238075539c7f364bc9879ac42a71a18011297d7e6"
+      }
     }
   ]
 }
