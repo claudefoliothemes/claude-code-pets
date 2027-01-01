@@ -1,6 +1,6 @@
 # Claude Code pets from ClaudeFolio
 
-Fifteen pixel pets that stand on top of the Claude Code message box and react to what Claude is doing. They type while it edits, hold up a magnifying glass while it reads, jump when a turn is done, and nap when you are away. Each has moods, and says so in a speech bubble now and then. Click one to pet it, drag it to carry it, and keep more than one if you like.
+Sixteen pixel pets that stand on top of the Claude Code message box and react to what Claude is doing. They type while it edits, hold up a magnifying glass while it reads, jump when a turn is done, and nap when you are away. Each has moods, and says so in a speech bubble now and then. Click one to pet it, drag it to carry it, and keep more than one if you like.
 
 See them all moving at [claudefolio.com/pets](https://claudefolio.com/pets).
 
@@ -13,7 +13,7 @@ See them all moving at [claudefolio.com/pets](https://claudefolio.com/pets).
 | ![Lily](previews/lily-frog.gif)<br>**Lily** the frog: A round green frog wearing a pink water lily. Takes big flat jumps, and spends quiet moments watching a fly that shouldn't have come so close.<br>`/plugin install lily-frog --marketplace claudefoliothemes/claude-code-pets` | ![Widget](previews/widget-robot.gif)<br>**Widget** the robot: A little teal robot with a screen for a face. Rolls around on one wheel, dances to a tune nobody else can hear, and powers down to rest.<br>`/plugin install widget-robot --marketplace claudefoliothemes/claude-code-pets` |
 | ![Biscuit](previews/biscuit-corgi.gif)<br>**Biscuit** the corgi: A fawn and white corgi with big ears and a red bandana. Herds everything in sight on very short legs, and sploots flat on the floor between jobs.<br>`/plugin install biscuit-corgi --marketplace claudefoliothemes/claude-code-pets` | ![Honey](previews/honey-dachshund.gif)<br>**Honey** the cream dachshund: A cream long-haired dachshund puppy with feathery ears and a teal collar. Soft-spoken and gentle, and rests chin on paws to look up at you between jobs.<br>`/plugin install honey-dachshund --marketplace claudefoliothemes/claude-code-pets` |
 | ![Hazel](previews/hazel-chipmunk.gif)<br>**Hazel** the chipmunk: A rust-red chipmunk with big round eyes, a striped face, and a bushy tail that wags. Hops along facing you, and stuffs acorns into both cheeks between jobs.<br>`/plugin install hazel-chipmunk --marketplace claudefoliothemes/claude-code-pets` | ![Waffles](previews/waffles-golden-retriever.gif)<br>**Waffles** the golden retriever: A golden puppy with floppy ears, a happy tongue, and a feathery tail that never stops. Fetches a tennis ball and drops it at your feet between jobs.<br>`/plugin install waffles-golden-retriever --marketplace claudefoliothemes/claude-code-pets` |
-| ![Puddles](previews/puddles-rubber-duck.gif)<br>**Puddles** the rubber duck: A glossy yellow bath duck with an orange bill and a squeak. The rubber duck for your debugging: it listens while you explain the code, and now and then a light bulb comes on.<br>`/plugin install puddles-rubber-duck --marketplace claudefoliothemes/claude-code-pets` | |
+| ![Puddles](previews/puddles-rubber-duck.gif)<br>**Puddles** the rubber duck: A glossy yellow bath duck with an orange bill and a squeak. The rubber duck for your debugging: it listens while you explain the code, and now and then a light bulb comes on.<br>`/plugin install puddles-rubber-duck --marketplace claudefoliothemes/claude-code-pets` | ![Sesame](previews/sesame-black-cat.gif)<br>**Sesame** the black cat: A sleek black cat with big yellow-green eyes and a gold charm on its collar. Watches you work, judges gently, and now and then pushes a mug off the edge.<br>`/plugin install sesame-black-cat --marketplace claudefoliothemes/claude-code-pets` |
 
 ## Install
 
@@ -31,4 +31,4 @@ When a turn starts and ends, which kind of tool is running, and whether it faile
 
 ## License
 
-MIT. All fifteen are original characters by ClaudeFolio. Not made by Anthropic. Looking for a new backdrop too? See the [Claude Code themes](https://github.com/claudefoliothemes/claude-code-themes).
+MIT. All sixteen are original characters by ClaudeFolio. Not made by Anthropic. Looking for a new backdrop too? See the [Claude Code themes](https://github.com/claudefoliothemes/claude-code-themes).
